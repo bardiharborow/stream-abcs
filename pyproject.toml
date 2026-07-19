@@ -42,7 +42,7 @@ packages = ["src/stream_abcs"]
 [dependency-groups]
 dev = [
     "mypy>=2.1.0",
-    "ruff>=0.15.14",
+    "ruff>=0.15.21",
 ]
 
 [tool.ruff.lint]
